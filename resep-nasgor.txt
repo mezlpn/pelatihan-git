@@ -3,9 +3,13 @@ resep nasi goreng
 bahan bahan:
 - nasi
 - minyak
+- sosis
 
 langkah-langkah
 1. masukkan minyak
 2. panaskan minyak didih
 3. masukkan telur
 4. masukkan nasi ke dalam wajan
+5. masukkan potongan sosis
+6. aduk hingga tercampur sempurna
+7. sajikan dengan piring
